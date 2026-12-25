@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/kbd_bg"
+    android:orientation="vertical"
+    android:paddingBottom="10dp">
+
+    <LinearLayout
+        android:id="@+id/otp_suggestion_bar"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@color/kbd_bar_bg"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/otp_source_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Waiting for Gmail, WhatsApp, or SMS OTP"
+                android:textColor="@color/kbd_text_muted"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/otp_code_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.12"
+                android:textColor="@color/kbd_text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/otp_insert_button"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:layout_marginEnd="6dp"
+            android:backgroundTint="@color/kbd_accent"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="14dp"
+            android:text="Fill"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btn_toggle_mode"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="48dp"
+            android:layout_height="32dp"
+            android:text="123"
+            android:textColor="@color/kbd_text_primary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/mode_indicator_label"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone" />
+
+        <ImageButton
+            android:id="@+id/otp_dismiss_button"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Dismiss OTP suggestion"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            app:tint="@color/kbd_text_muted" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/numeric_keypad_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="6dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:orientation="horizontal">
+            <Button android:id="@+id/key_1" style="@style/IosNumKey" android:text="1" />
+            <Button android:id="@+id/key_2" style="@style/IosNumKey" android:text="2" />
+            <Button android:id="@+id/key_3" style="@style/IosNumKey" android:text="3" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:orientation="horizontal">
+            <Button android:id="@+id/key_4" style="@style/IosNumKey" android:text="4" />
+            <Button android:id="@+id/key_5" style="@style/IosNumKey" android:text="5" />
+            <Button android:id="@+id/key_6" style="@style/IosNumKey" android:text="6" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:orientation="horizontal">
+            <Button android:id="@+id/key_7" style="@style/IosNumKey" android:text="7" />
+            <Button android:id="@+id/key_8" style="@style/IosNumKey" android:text="8" />
+            <Button android:id="@+id/key_9" style="@style/IosNumKey" android:text="9" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:orientation="horizontal">
+            <Button android:id="@+id/key_to_abc" style="@style/IosSpecialKey" android:text="ABC" />
+            <Button android:id="@+id/key_0" style="@style/IosNumKey" android:text="0" />
+            <Button android:id="@+id/key_backspace_num" style="@style/IosSpecialKey" android:text="⌫" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/key_done_num"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/kbd_accent"
+            android:text="Done"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/qwerty_keypad_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="4dp"
+        android:visibility="gone">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="46dp" android:orientation="horizontal">
+            <Button style="@style/IosAlphaKey" android:tag="q" android:text="q" />
+            <Button style="@style/IosAlphaKey" android:tag="w" android:text="w" />
+            <Button style="@style/IosAlphaKey" android:tag="e" android:text="e" />
+            <Button style="@style/IosAlphaKey" android:tag="r" android:text="r" />
+            <Button style="@style/IosAlphaKey" android:tag="t" android:text="t" />
+            <Button style="@style/IosAlphaKey" android:tag="y" android:text="y" />
+            <Button style="@style/IosAlphaKey" android:tag="u" android:text="u" />
+            <Button style="@style/IosAlphaKey" android:tag="i" android:text="i" />
+            <Button style="@style/IosAlphaKey" android:tag="o" android:text="o" />
+            <Button style="@style/IosAlphaKey" android:tag="p" android:text="p" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="6dp" android:paddingHorizontal="14dp" android:orientation="horizontal">
+            <Button style="@style/IosAlphaKey" android:tag="a" android:text="a" />
+            <Button style="@style/IosAlphaKey" android:tag="s" android:text="s" />
+            <Button style="@style/IosAlphaKey" android:tag="d" android:text="d" />
+            <Button style="@style/IosAlphaKey" android:tag="f" android:text="f" />
+            <Button style="@style/IosAlphaKey" android:tag="g" android:text="g" />
+            <Button style="@style/IosAlphaKey" android:tag="h" android:text="h" />
+            <Button style="@style/IosAlphaKey" android:tag="j" android:text="j" />
+            <Button style="@style/IosAlphaKey" android:tag="k" android:text="k" />
+            <Button style="@style/IosAlphaKey" android:tag="l" android:text="l" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="6dp" android:orientation="horizontal">
+            <Button android:id="@+id/key_shift" style="@style/IosSpecialKey" android:layout_weight="1.4" android:text="⇧" />
+            <Button style="@style/IosAlphaKey" android:tag="z" android:text="z" />
+            <Button style="@style/IosAlphaKey" android:tag="x" android:text="x" />
+            <Button style="@style/IosAlphaKey" android:tag="c" android:text="c" />
+            <Button style="@style/IosAlphaKey" android:tag="v" android:text="v" />
+            <Button style="@style/IosAlphaKey" android:tag="b" android:text="b" />
+            <Button style="@style/IosAlphaKey" android:tag="n" android:text="n" />
+            <Button style="@style/IosAlphaKey" android:tag="m" android:text="m" />
+            <Button android:id="@+id/key_backspace_alpha" style="@style/IosSpecialKey" android:layout_weight="1.4" android:text="⌫" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="6dp" android:orientation="horizontal">
+            <Button android:id="@+id/key_to_123" style="@style/IosSpecialKey" android:layout_weight="1.6" android:text="123" />
+            <Button android:id="@+id/key_space" style="@style/IosAlphaKey" android:layout_weight="5" android:text="space" />
+            <Button android:id="@+id/key_return_alpha" style="@style/IosSpecialKey" android:layout_weight="2" android:text="return" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

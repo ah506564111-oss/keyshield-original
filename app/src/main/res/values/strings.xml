@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KeyShield OTP Keyboard</string>
+    <string name="ime_label">KeyShield OTP Keyboard</string>
+    <string name="listener_label">KeyShield OTP Keyboard OTP Reader</string>
+    <string name="a11y_label">KeyShield OTP Keyboard Auto-Filler</string>
+    <string name="a11y_description">Detects OTP and passcode fields on banking screens like Soneri Bank and Easypaisa to auto-fill Gmail and WhatsApp verification codes locally on-device and pop up the keyboard.</string>
+</resources>

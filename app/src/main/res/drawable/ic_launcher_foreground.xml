@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle OTP QuickType Suggestion Bar -->
+    <path
+        android:fillColor="#28FFFFFF"
+        android:strokeColor="#55FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M24,29 L84,29 Q87,29 87,32 L87,40 Q87,43 84,43 L24,43 Q21,43 21,40 L21,32 Q21,29 24,29 Z" />
+
+    <!-- Shield icon centered inside OTP bar -->
+    <path
+        android:fillColor="#10B981"
+        android:strokeColor="#6EE7B7"
+        android:strokeWidth="1.2"
+        android:pathData="M54,24 L63,28 L63,36 C63,41.5 58.5,45.5 54,47.5 C49.5,45.5 45,41.5 45,36 L45,28 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,35.5 L52.8,38.5 L58.5,32.5" />
+
+    <!-- Row 1: 5 Frosted White Keycaps -->
+    <path android:fillColor="#F8FAFC" android:pathData="M21,51 h10 a2.5,2.5 0 0 1 2.5,2.5 v7 a2.5,2.5 0 0 1 -2.5,2.5 h-10 a2.5,2.5 0 0 1 -2.5,-2.5 v-7 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#F8FAFC" android:pathData="M35.5,51 h10 a2.5,2.5 0 0 1 2.5,2.5 v7 a2.5,2.5 0 0 1 -2.5,2.5 h-10 a2.5,2.5 0 0 1 -2.5,-2.5 v-7 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#F8FAFC" android:pathData="M50,51 h10 a2.5,2.5 0 0 1 2.5,2.5 v7 a2.5,2.5 0 0 1 -2.5,2.5 h-10 a2.5,2.5 0 0 1 -2.5,-2.5 v-7 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#F8FAFC" android:pathData="M64.5,51 h10 a2.5,2.5 0 0 1 2.5,2.5 v7 a2.5,2.5 0 0 1 -2.5,2.5 h-10 a2.5,2.5 0 0 1 -2.5,-2.5 v-7 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#F8FAFC" android:pathData="M79,51 h8 a2.5,2.5 0 0 1 2.5,2.5 v7 a2.5,2.5 0 0 1 -2.5,2.5 h-8 a2.5,2.5 0 0 1 -2.5,-2.5 v-7 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+
+    <!-- Row 2: 4 Centered Keycaps -->
+    <path android:fillColor="#EEF2F7" android:pathData="M24,65.5 h11 a2.5,2.5 0 0 1 2.5,2.5 v7 a2.5,2.5 0 0 1 -2.5,2.5 h-11 a2.5,2.5 0 0 1 -2.5,-2.5 v-7 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#EEF2F7" android:pathData="M39.5,65.5 h11 a2.5,2.5 0 0 1 2.5,2.5 v7 a2.5,2.5 0 0 1 -2.5,2.5 h-11 a2.5,2.5 0 0 1 -2.5,-2.5 v-7 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#EEF2F7" android:pathData="M55,65.5 h11 a2.5,2.5 0 0 1 2.5,2.5 v7 a2.5,2.5 0 0 1 -2.5,2.5 h-11 a2.5,2.5 0 0 1 -2.5,-2.5 v-7 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#EEF2F7" android:pathData="M70.5,65.5 h14 a2.5,2.5 0 0 1 2.5,2.5 v7 a2.5,2.5 0 0 1 -2.5,2.5 h-14 a2.5,2.5 0 0 1 -2.5,-2.5 v-7 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+
+    <!-- Row 3: Shift + Wide Spacebar + Return -->
+    <path android:fillColor="#DCE4F0" android:pathData="M21,80 h12 a2.5,2.5 0 0 1 2.5,2.5 v5.5 a2.5,2.5 0 0 1 -2.5,2.5 h-12 a2.5,2.5 0 0 1 -2.5,-2.5 v-5.5 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M38.5,80 h31 a2.5,2.5 0 0 1 2.5,2.5 v5.5 a2.5,2.5 0 0 1 -2.5,2.5 h-31 a2.5,2.5 0 0 1 -2.5,-2.5 v-5.5 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#38BDF8" android:pathData="M75,80 h12 a2.5,2.5 0 0 1 2.5,2.5 v5.5 a2.5,2.5 0 0 1 -2.5,2.5 h-12 a2.5,2.5 0 0 1 -2.5,-2.5 v-5.5 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+</vector>
